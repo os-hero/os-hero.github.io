@@ -1,11 +1,11 @@
-version: 1.9.0
+version: 1.10.0
 files:
-  - url: https://github.com/os-hero/os-hero/releases/download/v1.9.0/OS-Hero-1.9.0-arm64.zip
-    sha512: RR8MGND/RT1KVX7C3cKPajE3jmvGVJHiL4fltsBa6Zxihi5vZqDQREbktwAobIFy6+1lFT+I9hPKhfa04LEZAQ==
-    size: 99137736
-  - url: https://github.com/os-hero/os-hero/releases/download/v1.9.0/OS-Hero-1.9.0-arm64.dmg
-    sha512: EZHfXAsvWxHqI9AzTPI8xYvJR1NUNzThAbOh05w/vPZNc37/4MJQecfWTNMPj8wWSei/8g/IAOrwSzzk0Xtm4w==
-    size: 103688089
-path: https://github.com/os-hero/os-hero/releases/download/v1.9.0/OS-Hero-1.9.0-arm64.zip
-sha512: RR8MGND/RT1KVX7C3cKPajE3jmvGVJHiL4fltsBa6Zxihi5vZqDQREbktwAobIFy6+1lFT+I9hPKhfa04LEZAQ==
-releaseDate: '2026-12-06T16:34:36.446Z'
+  - url: https://github.com/os-hero/os-hero/releases/download/v1.10.0/OS-Hero-1.10.0-arm64.zip
+    sha512: +BoQeQLhpJy6GiFtIFY271zbVCenwpPBNalOaGXJ5DOi/ffLsCXpSwTFjnP5s2ibyh+/wRlZpk1NyHG25zJMuw==
+    size: 99136135
+  - url: https://github.com/os-hero/os-hero/releases/download/v1.10.0/OS-Hero-1.10.0-arm64.dmg
+    sha512: 23hjPmj5s3HnEgZk8IGS+kv879WrRZEIItVNfRpl6L6C/J6BO+lxQJXUFSmg4kH0kgANbq3NaZKlsHMGs4zwiw==
+    size: 103679732
+path: https://github.com/os-hero/os-hero/releases/download/v1.10.0/OS-Hero-1.10.0-arm64.zip
+sha512: +BoQeQLhpJy6GiFtIFY271zbVCenwpPBNalOaGXJ5DOi/ffLsCXpSwTFjnP5s2ibyh+/wRlZpk1NyHG25zJMuw==
+releaseDate: '2026-12-07T18:09:12.724Z'
